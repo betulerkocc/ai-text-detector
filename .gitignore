@@ -1,0 +1,16 @@
+# Python sistem kalıntıları ve önbellekleri (Mutlaka gizlenmeli)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Streamlit sistem kalıntıları
+.streamlit/
+
+# İşletim sistemi kalıntıları
+.DS_Store
+Thumbs.db
+
+# data/ ve models/ klasörlerini artık İGNORLAMIYORUZ. 
+# Böylece hoca indirdiğinde her şey hazır olacak.
